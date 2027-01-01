@@ -1,4 +1,4 @@
-*Лекция 14 · 7 ноября 2026 года*
+*Лекция 14 · 7 ноября 2026 года · 55 мин*
 
 # Relaxed atomics, sharing и false sharing
 
